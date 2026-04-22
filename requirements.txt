@@ -15,7 +15,7 @@ PyPDF2>=3.0.1
 python-dotenv>=1.0.0
 python_Levenshtein>=0.21.0
 pyvis>=0.3.2
-Requests>=2.31.0
+Requests>=2.32.5
 scholarly==1.7.6
 scidownl>=1.0.2
 scikit_learn>=1.2.2
