@@ -21,6 +21,6 @@ scidownl>=1.0.2
 scikit_learn>=1.2.2
 scipy>=1.10.1
 setuptools>=67.7.2
-six>=1.16.0
+six>=1.17.0
 spacy>=3.5.2
 yake>=0.4.8
